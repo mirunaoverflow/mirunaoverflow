@@ -1,16 +1,32 @@
-## Hi there 👋
+{
+  "name": "Miruna",
+  "role": "Computer Science Student",
 
-<!--
-**mirunaoverflow/mirunaoverflow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  "interests": [
+    "Software Engineering",
+    "Artificial Intelligence",
+    "Data & Databases"
+  ],
 
-Here are some ideas to get you started:
+  "languages": [
+    "Python",
+    "Java",
+    "C",
+    "JavaScript",
+    "PHP",
+    "SQL",
+    "R"
+  ],
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  "tools": [
+    "Git",
+    "GitHub",
+    "Linux",
+    "MySQL",
+    "PostgreSQL",
+    "Figma"
+  ],
+
+  "status": "Open to internship opportunities",
+  "availability": "April 2027"
+}
