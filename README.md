@@ -1,32 +1,28 @@
-{
-  "name": "Miruna",
-  "role": "Computer Science Student",
 
-  "interests": [
-    "Software Engineering",
-    "Artificial Intelligence",
-    "Data & Databases"
-  ],
+```yaml
+profile:
+  role: Computer Science Student
 
-  "languages": [
-    "Python",
-    "Java",
-    "C",
-    "JavaScript",
-    "PHP",
-    "SQL",
-    "R"
-  ],
+  interests:
+    - Software Engineering
+    - Artificial Intelligence
+    - Data & Databases
 
-  "tools": [
-    "Git",
-    "GitHub",
-    "Linux",
-    "MySQL",
-    "PostgreSQL",
-    "Figma"
-  ],
+  languages:
+    - Python
+    - Java
+    - C
+    - JavaScript
+    - PHP
+    - SQL
+    - R
 
-  "status": "Open to internship opportunities",
-  "availability": "April 2027"
-}
+  tools:
+    - Git
+    - GitHub
+    - Linux
+    - MySQL
+    - PostgreSQL
+    - Figma
+
+```
